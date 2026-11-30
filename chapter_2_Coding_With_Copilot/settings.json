@@ -1,0 +1,7 @@
+{
+    "github.copilot.chat.reviewSelection.instructions": [
+        {
+            "text": "Ensure every function and method has a clear, concise docstring describing its purpose, parameters, return value, and any relevant exceptions. Add inline comments only when necessary to clarify complex or non-obvious logic. Avoid redundant or unnecessary comments."
+        }
+    ]
+}
